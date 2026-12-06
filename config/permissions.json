@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "Delegated Microsoft Graph permission catalog for migrating from Microsoft MCP Server for Enterprise (/enterprise) to Microsoft MCP Server for IT Admins (/admin).",
+  "endpoints": {
+    "legacy": "https://mcp.svc.cloud.microsoft/enterprise",
+    "current": "https://mcp.svc.cloud.microsoft/admin"
+  },
+  "resourceAppIds": {
+    "microsoftGraph": "00000003-0000-0000-c000-000000000000",
+    "legacyMcpServerForEnterprise": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4"
+  },
+  "permissions": {
+    "core": [
+      "MCP.Server.Access",
+      "User.Read",
+      "EntitlementMgmt-SubjectAccess.ReadWrite"
+    ],
+    "entra_migrated": [
+      "AccessReview.Read.All",
+      "AdministrativeUnit.Read.All",
+      "Application.Read.All",
+      "AuditLog.Read.All",
+      "AuthenticationContext.Read.All",
+      "DelegatedPermissionGrant.Read.All",
+      "Device.Read.All",
+      "DirectoryRecommendations.Read.All",
+      "Domain.Read.All",
+      "EntitlementManagement.Read.All",
+      "Group.Read.All",
+      "GroupMember.Read.All",
+      "HealthMonitoringAlert.Read.All",
+      "IdentityRiskEvent.Read.All",
+      "IdentityRiskyServicePrincipal.Read.All",
+      "IdentityRiskyUser.Read.All",
+      "LicenseAssignment.Read.All",
+      "LifecycleWorkflows-CustomExt.Read.All",
+      "LifecycleWorkflows-Reports.Read.All",
+      "LifecycleWorkflows-Workflow.Read.All",
+      "LifecycleWorkflows-Workflow.ReadBasic.All",
+      "LifecycleWorkflows.Read.All",
+      "NetworkAccess-Reports.Read.All",
+      "NetworkAccess.Read.All",
+      "OrgContact.Read.All",
+      "Organization.Read.All",
+      "Policy.Read.All",
+      "Policy.Read.ConditionalAccess",
+      "ProvisioningLog.Read.All",
+      "Reports.Read.All",
+      "RoleAssignmentSchedule.Read.Directory",
+      "RoleEligibilitySchedule.Read.Directory",
+      "RoleManagement.Read.Directory",
+      "SecurityAlert.Read.All",
+      "SecurityIncident.Read.All",
+      "ServiceHealth.Read.All",
+      "ServiceMessage.Read.All",
+      "Synchronization.Read.All",
+      "User.Read.All",
+      "UserAuthenticationMethod.Read.All"
+    ],
+    "intune_read": [
+      "DeviceManagementApps.Read.All",
+      "DeviceManagementCloudCA.Read.All",
+      "DeviceManagementConfiguration.Read.All",
+      "DeviceManagementDeploymentPlans.Read.All",
+      "DeviceManagementManagedDevices.Read.All",
+      "DeviceManagementRBAC.Read.All",
+      "DeviceManagementScripts.Read.All",
+      "DeviceManagementServiceConfig.Read.All"
+    ],
+    "optional_cloudpc": [
+      "CloudPC.Read.All"
+    ]
+  },
+  "clientRedirectPresets": {
+    "universal": [
+      "http://localhost",
+      "http://127.0.0.1",
+      "https://login.microsoftonline.com/common/oauth2/nativeclient"
+    ],
+    "antigravity": [
+      "https://antigravity.google/oauth-callback",
+      "https://login.microsoftonline.com/common/oauth2/nativeclient"
+    ],
+    "vscode": [
+      "https://vscode.dev/redirect",
+      "http://127.0.0.1"
+    ],
+    "claude": [
+      "https://claude.ai/api/mcp/auth_callback",
+      "http://localhost"
+    ],
+    "chatgpt": [
+      "https://chatgpt.com/connector_platform_oauth_redirect"
+    ]
+  }
+}
